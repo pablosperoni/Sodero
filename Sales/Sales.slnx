@@ -1,4 +1,7 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".editorconfig" />
+  </Folder>
   <Project Path="Sales.Api/Sales.Api.csproj" />
   <Project Path="Sales.Mobile/Sales.Mobile.csproj" />
   <Project Path="Sales.Shared/Sales.Shared.csproj" />
